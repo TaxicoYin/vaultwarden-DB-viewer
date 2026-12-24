@@ -1,0 +1,22 @@
+# Local vaults, SQLite sidecars and exports
+*.sqlite
+*.sqlite3
+*.db
+*-wal
+*-shm
+*-journal
+*.csv
+*.bak
+*.zip
+backups/
+exports/
+
+# Secrets and development files
+*.pem
+*.key
+*.p12
+.env
+.env.*
+node_modules/
+.viewer-build/
+.DS_Store
